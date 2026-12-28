@@ -2,9 +2,9 @@
 
 Preview only. This is not the live Wildrose website and does not change wildroseautomations.ca.
 
-Sunset clouds homepage preview with two paths:
+Waitlist page for the bridge between customers' AI agents and business agents.
 
-- Continue to the Voice Agent: https://wildroseautomations.ca/configure
-- Join the Waitlist for the WebMCP Tunnel Pipeliner
-
-Note: the waitlist form in this preview opens a prefilled email (mailto) to jack@wildroseautomations.ca. It does not capture or store signups. Real waitlist capture still needs to be added before this goes live.
+- `index.html`: content, styles and signup forms
+- `bridge.js`: the 3D bridge and the scroll flight
+- Signups are sent to the Rose lead server with source `bridge-waitlist`.
+- `noindex` is set. Remove it, and update the `og:` addresses, when the page moves to its permanent home.
